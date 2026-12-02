@@ -19,6 +19,10 @@
             <img src="{{ public_path('images/Studiomeds_cropped.png') }}" width="250">
         </div>
 
+        <div style="border: 2px solid #FF750F; background-color: #fffaed; padding: 10px 12px; margin-bottom: 20px; font-weight: bold; text-align: center;">
+            These medications are available over the counter. This prescription must be given to your artist to meet Michigan regulations. Do not take to pharmacy.
+        </div>
+
 
         <h4>Prescription: Aspercreme 4% lidocaine cream</h4>
 
@@ -29,12 +33,12 @@
 
 
         <p><strong>Medication:</strong> Aspercreme or generic equivalent (Lidocaine 4% topical ointment)</p>
-        <p><strong>Active:</strong> Lidocaine HCl 4% </p>
-        <p><strong>Inactive:</strong> acrylates/C10-30 alkyl acrylate crosspolymer, alcohol denat. (15%), aloe barbadensis leaf juice, aminomethyl propanol, C30-45 alkyl cetearyl dimethicone crosspolymer, caprylyl methicone, cetearyl alcohol, ceteth-20 phosphate, dicetyl phosphate, dimethicone, disodium EDTA, ethylhexylglycerin, glyceryl stearate, methylparaben, steareth-21, water</p>
 
         <p><strong>Sig:</strong> Apply to unbroken skin prior to procedure. Do not apply more than 10 g in one sitting.</p>
         <p><strong>Dispense:</strong> 49.6 g (1 tube) </p>
         <p><strong>Refills:</strong> None</p>
+
+        <p><strong>Note to Pharmacy:</strong> Do not fill. Patients can purchase over the counter. Prescription is to meet Michigan Health Department requirements.</p>
 
 
         <h5>Prescriber:</h5>

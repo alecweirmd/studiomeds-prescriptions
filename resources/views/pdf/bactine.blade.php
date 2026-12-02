@@ -19,6 +19,10 @@
             <img src="{{ public_path('images/Studiomeds_cropped.png') }}" width="250">
         </div>
 
+        <div style="border: 2px solid #FF750F; background-color: #fffaed; padding: 10px 12px; margin-bottom: 20px; font-weight: bold; text-align: center;">
+            These medications are available over the counter. This prescription must be given to your artist to meet Michigan regulations. Do not take to pharmacy.
+        </div>
+
 
         <h4>Prescription: Bactine Max Spray (Lidocaine 4%)</h4>
 
@@ -28,13 +32,12 @@
         <p><strong>Date:</strong> {{date('m/d/Y')}}</p>
 
         <p><strong>Medication:</strong> Bactine Max Spray or generic equivalent (Lidocaine 4%)</p>
-        
-        <p><strong>Active:</strong> Lidocaine HCl 4%</p>
-        <p><strong>InActive:</strong> Benzalkonium chloride 0.13% (antiseptic), Poloxamer 188, Edetate disodium, Citric acid, Sodium citrate, Purified water</p>
 
         <p><strong>Sig:</strong> Apply a thin layer of medication to the affected area of skin. Do not apply more than 4 sprays twice in a given session.</p>
         <p><strong>Dispense:</strong> 5 fluid ounces (1 bottle)</p>
         <p><strong>Refills:</strong> None</p>
+
+        <p><strong>Note to Pharmacy:</strong> Do not fill. Patients can purchase over the counter. Prescription is to meet Michigan Health Department requirements.</p>
 
 
         <h5>Prescriber:</h5>

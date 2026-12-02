@@ -19,6 +19,10 @@
             <img src="{{ public_path('images/Studiomeds_cropped.png') }}" width="250">
         </div>
 
+        <div style="border: 2px solid #FF750F; background-color: #fffaed; padding: 10px 12px; margin-bottom: 20px; font-weight: bold; text-align: center;">
+            These medications are available over the counter. This prescription must be given to your artist to meet Michigan regulations. Do not take to pharmacy.
+        </div>
+
 
         <h4>Prescription: Zensa Numbing Cream (Lidocaine 5% topical cream)</h4>
 
@@ -31,12 +35,11 @@
         <p>NDC: 69805-786-01</p>
         <p>Manufacturer: Alera Skin Care Products Inc.</p>
 
-        <p><strong>Active:</strong> Lidocaine 5%</p>
-        <p><strong>Inactive:</strong> benzyl alcohol, carbopol, lecithin, propylene glycol, vitamin E acetate, purified water</p>
-
         <p><strong>Sig:</strong> Apply to skin in procedure area prior to procedure. May reapply on broken skin during procedure as needed. Do not apply more than 4 g total across the entire procedure. Do not occlude. Do not combine with other topical anesthetics.</p>
         <p><strong>Dispense:</strong> 30 g (1 tube)</p>
         <p><strong>Refills:</strong> None</p>
+
+        <p><strong>Note to Pharmacy:</strong> Do not fill. Patients can purchase over the counter. Prescription is to meet Michigan Health Department requirements.</p>
 
 
         <h5>Prescriber:</h5>
